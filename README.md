@@ -4,7 +4,7 @@
 
 **Desenvolvedor Full Stack Pleno/Sênior · .NET · React · AWS**
 
-*Back-end é meu forte, front-end é o plus — construo sistemas críticos de ponta a ponta.*
+*Back-end é meu forte, front-end é o plus: construo sistemas críticos de ponta a ponta.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samnascimento-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samnascimento/)
 [![Gmail](https://img.shields.io/badge/Gmail-samuel.pn15%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuel.pn15@gmail.com)
@@ -15,10 +15,10 @@
 
 ## Sobre mim
 
-- 🏦 Trabalho com sistemas financeiros críticos — microsserviços, mensageria e APIs de pagamento
+- 🏦 Trabalho com sistemas financeiros críticos: microsserviços, mensageria e APIs de pagamento
 - 🛠️ .NET/C# no back-end, React/TypeScript no front, AWS e Azure DevOps na infraestrutura
 - 🤖 Uso agentes de IA no fluxo de desenvolvimento, com testes automatizados, code review e guardrails de qualidade
-- 🏃 Corredor de rua nas horas vagas — construindo ferramentas para assessorias de corrida
+- 🏃 Corredor de rua nas horas vagas, construindo ferramentas para assessorias de corrida
 - 🌍 São Paulo, Brasil · Português nativo · Inglês avançado
 
 ## Stack principal
@@ -42,9 +42,9 @@
 
 ## O que eu construo
 
-- **Microsserviços e APIs** — arquitetura orientada a eventos, RabbitMQ/MassTransit, BFF e API Gateway
-- **Sistemas transacionais** — consistência, idempotência e resiliência em fluxos críticos
-- **Produtos de ponta a ponta** — do banco de dados à interface, com CI/CD e observabilidade
+- **Microsserviços e APIs**: arquitetura orientada a eventos, RabbitMQ/MassTransit, BFF e API Gateway
+- **Sistemas transacionais**: consistência, idempotência e resiliência em fluxos críticos
+- **Produtos de ponta a ponta**: do banco de dados à interface, com CI/CD e observabilidade
 
 ---
 
