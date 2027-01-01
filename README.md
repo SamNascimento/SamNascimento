@@ -21,7 +21,7 @@ Back-end é meu forte, front-end é o plus. Hoje trabalho na BRQ, alocado em cli
 
 - **BRQ:** microsserviço completo de transferências, com API para a comunicação síncrona e mensageria para a assíncrona.
 - **Tradimus:** automações que coletam dados de portais de saúde para o financeiro de hospitais.
-- **Droper:** tela de livestream para lançamentos de sneakers, com qualidade de vídeo que se adapta à rede de quem assiste.
+- **Droper:** atuação full stack na evolução e sustentação do site e do aplicativo de um e-commerce de sneakers, incluindo a tela de livestream dos lançamentos, com vídeo que se adapta à rede de quem assiste.
 
 ## Projetos
 
