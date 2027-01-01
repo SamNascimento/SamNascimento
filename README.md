@@ -1,55 +1,46 @@
-<div align="center">
+<a href="https://samnascimento.github.io/"><img src="assets/capa.svg" width="100%" alt="Samuel Nascimento, desenvolvedor full stack pleno/sênior, de São Paulo. C# e .NET, React e AWS. Sistemas financeiros, de saúde e de e-commerce desde 2022."></a>
 
-# Olá, eu sou o Samuel Nascimento 👋
+<p>
+<a href="https://samnascimento.github.io/"><img src="assets/botao-portfolio.svg" height="44" alt="Ver portfólio"></a>
+<a href="https://www.linkedin.com/in/samnascimento/"><img src="assets/botao-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:samuel.pn15@gmail.com"><img src="assets/botao-email.svg" height="44" alt="Enviar e-mail"></a>
+</p>
 
-**Desenvolvedor Full Stack Pleno/Sênior · .NET · React · AWS**
+Back-end é meu forte, front-end é o plus. Hoje trabalho na BRQ, alocado em cliente do setor financeiro, em um sistema que automatiza a transferência de investimentos entre contas de mesma titularidade.
 
-*Back-end é meu forte, front-end é o plus: construo sistemas críticos de ponta a ponta.*
+**Aberto a oportunidades** CLT em São Paulo (presencial, híbrido ou remoto) e vagas internacionais remotas.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-samnascimento-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samnascimento/)
-[![Gmail](https://img.shields.io/badge/Gmail-samuel.pn15%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samuel.pn15@gmail.com)
+## O que usei em cada empresa
 
-</div>
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-celular-escuro.svg">
+<source media="(max-width: 600px)" srcset="assets/stack-celular-claro.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stack-escuro.svg">
+<img src="assets/stack-claro.svg" width="100%" alt="Stack por empresa. Back-end em C# e .NET em todas. Droper: AngularJS, SQL, HLS, AWS, MediaLive e ELB. Tradimus: Vue.js, MySQL, SQL Server, PostgreSQL, Selenium e AWS. BRQ: React, TypeScript, Node.js, SQL Server, PostgreSQL, Redis, RabbitMQ, MassTransit, Amazon SQS, AWS, Azure DevOps, Docker, Kubernetes e Datadog.">
+</picture>
 
----
+- **BRQ:** microsserviço completo de transferências, com API para a comunicação síncrona e mensageria para a assíncrona.
+- **Tradimus:** automações que coletam dados de portais de saúde para o financeiro de hospitais.
+- **Droper:** tela de livestream para lançamentos de sneakers, com qualidade de vídeo que se adapta à rede de quem assiste.
 
-## Sobre mim
+## Projetos
 
-- 🏦 Trabalho com sistemas financeiros críticos: microsserviços, mensageria e APIs de pagamento
-- 🛠️ .NET/C# no back-end, React/TypeScript no front, AWS e Azure DevOps na infraestrutura
-- 🤖 Uso agentes de IA no fluxo de desenvolvimento, com testes automatizados, code review e guardrails de qualidade
-- 🏃 Corredor de rua nas horas vagas, construindo ferramentas para assessorias de corrida
-- 🌍 São Paulo, Brasil · Português nativo · Inglês avançado
+<p>
+<a href="https://github.com/SamNascimento/ledgerflow-api"><img src="assets/ledgerflow.svg" width="410" alt="LedgerFlow API: ledger de partidas dobradas em Java 25, Spring Boot e PostgreSQL. Débito igual a crédito, no domínio e no banco."></a>
+<a href="https://github.com/SamNascimento/Madcast"><img src="assets/madcast.svg" width="410" alt="Madcast: RPG de mesa online em C#, .NET 10, WPF e SignalR, em tempo real e com permissões decididas no servidor. Protótipo de estudo."></a>
+</p>
 
-## Stack principal
+- **[LedgerFlow API](https://github.com/SamNascimento/ledgerflow-api)** é como estou levando para Java o que já faço em .NET. Lançamentos não podem ser alterados, só estornados, e os testes usam PostgreSQL real. Em andamento: depósito, transferência e extrato são as próximas fases.
+- **[Madcast](https://github.com/SamNascimento/Madcast)** usa TLS com um certificado por mesa, e o que um jogador não pode ver não sai do servidor. Sem fins comerciais.
 
-<div align="center">
+## Como trabalho com IA
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Oriento agentes de IA e crio skills próprias, com testes automatizados e code review. No LedgerFlow, [as regras do agente](https://github.com/SamNascimento/ledgerflow-api/blob/main/CLAUDE.md) ficam no repositório: plano antes de editar, uma fase por vez e nada de commit sem eu pedir.
 
-</div>
+## Fora do trabalho
 
-## O que eu construo
-
-- **Microsserviços e APIs**: arquitetura orientada a eventos, RabbitMQ/MassTransit, BFF e API Gateway
-- **Sistemas transacionais**: consistência, idempotência e resiliência em fluxos críticos
-- **Produtos de ponta a ponta**: do banco de dados à interface, com CI/CD e observabilidade
+Corredor de rua nas horas vagas, construindo ferramentas para assessorias de corrida.
 
 ---
 
-<div align="center">
-
-*Aberto a oportunidades CLT em São Paulo (presencial, híbrido ou remoto) e vagas internacionais remotas.*
-
-</div>
+**In English:** full stack developer focused on .NET back-end, working since 2022 on financial, healthcare and e-commerce projects. English level: CEFR B2+. Open to remote international roles.
