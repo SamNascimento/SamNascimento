@@ -16,7 +16,7 @@ Back-end é meu forte, front-end é o plus. Hoje trabalho na BRQ, alocado em cli
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-celular-escuro.svg">
 <source media="(max-width: 600px)" srcset="assets/stack-celular-claro.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/stack-escuro.svg">
-<img src="assets/stack-claro.svg" width="100%" alt="Stack por empresa. Back-end em C# e .NET em todas. Droper: AngularJS, SQL, HLS, AWS, MediaLive e ELB. Tradimus: Vue.js, MySQL, SQL Server, PostgreSQL, Selenium e AWS. BRQ: React, TypeScript, Node.js, SQL Server, PostgreSQL, Redis, RabbitMQ, MassTransit, Amazon SQS, AWS, Azure DevOps, Docker, Kubernetes e Datadog.">
+<img src="assets/stack-claro.svg" alt="Stack por empresa. Back-end em C# e .NET em todas. Droper: AngularJS, SQL, HLS, AWS, MediaLive e ELB. Tradimus: Vue.js, MySQL, SQL Server, PostgreSQL, Selenium e AWS. BRQ: React, TypeScript, Node.js, SQL Server, PostgreSQL, Redis, RabbitMQ, MassTransit, Amazon SQS, AWS, Azure DevOps, Docker, Kubernetes e Datadog.">
 </picture>
 
 - **BRQ:** microsserviço completo de transferências, com API para a comunicação síncrona e mensageria para a assíncrona.
